@@ -1,0 +1,11 @@
+{
+  "id": "com.siditech.heliospeak",
+  "name": "HelioSpeak",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apk": "https://github.com/babagonigambo10/heliospeak-updates/releases/download/v1.0.0/heliospeak-1.0.0.apk",
+  "sha256": "6f0a324923eca15f38e84a7f803d5dee3a11c4eadc5220420cbd8bfa6d9092c1",
+  "size": 1095446,
+  "updated": "2026-12-30T09:14:39Z",
+  "notes": "First Android release. English speaking practice and multilingual learning in a Trusted Web Activity."
+}
