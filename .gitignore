@@ -1,0 +1,7 @@
+heliospeak-release.jks
+*.keystore
+app-release-*.apk
+app-release-*.aab
+release/
+node_modules/
+.android/
